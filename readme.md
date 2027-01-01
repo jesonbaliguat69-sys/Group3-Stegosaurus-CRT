@@ -48,4 +48,4 @@ Group3-Stegosaurus-CRT
 
 ## Credits and license
 
-Original system: [Stegosaurus](https://github.com/lemonyte/stegosaurus) by Lemonyte, released under the MIT License [`license.txt`](see `license.txt`).
+Original system: [Stegosaurus](https://github.com/lemonyte/stegosaurus) by Lemonyte, released under the MIT License [`license.txt`](see license.txt).
